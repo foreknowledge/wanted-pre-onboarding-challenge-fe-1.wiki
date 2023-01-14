@@ -41,7 +41,7 @@ Redux에서의 핵심은 `createStore` 입니다.
 
 `createStore`는 reducer를 인자로 넣으면, {dispatch, subscribe, getState}로 구성된 객체를 리턴합니다.
 
-`createStore()` 함수의 예외처리, enhancer, observable 등 고급 기술을 모두 뺀 scratch를 작성해 보면 아래와 같습니다.
+`createStore()` 함수의 예외처리, enhancer, observable 등 고급 기술을 모두 뺀 scratch를 아래와 같이 작성 해 보았습니다.
 
 ```javascript
 function createStore(reducer) {
