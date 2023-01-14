@@ -37,9 +37,11 @@ Flux에서의 Dispatcher가 Redux에서 Reducers로 대체된 것일 뿐 큰 흐
 
 ## createStore.js의 최소 기능 구현
 
-Redux에서의 핵심 기능은 `createStore`라고 할 수 있습니다.
+Redux에서의 핵심은 `createStore` 입니다. 
 
-`createStore()` 함수의 예외처리, enhancer, observable 등 고급 기술을 모두 뺀 scratch를 아래처럼 작성 해 보았습니다.
+`createStore`는 reducer를 인자로 넣으면, {dispatch, subscribe, getState}로 구성된 객체를 리턴합니다.
+
+`createStore()` 함수의 예외처리, enhancer, observable 등 고급 기술을 모두 뺀 scratch를 작성해 보면 아래와 같습니다.
 
 ```javascript
 function createStore(reducer) {
