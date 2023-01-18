@@ -67,6 +67,9 @@ function createStore(reducer) {
     return state;
   }
 
+  // reducer에서 받은 initialState 적용
+  dispatch({})
+
   return { dispatch, subscribe, getState };
 }
 ```
